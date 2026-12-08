@@ -1,6 +1,6 @@
 # Are you perhaps looking for: [mermaid-geocsv](https://github.com/Bathymetrix/mermaid-geocsv)?
 
-## This is retained as first-gen MATLAB parser (only) for MERMAID GeoCSV files.
+## This is retained as first-gen MATLAB parser (only) for MERMAID GeoCSV.
 
 Much of the work has been superseded by
 https://github.com/Bathymetrix/mermaid-geocsv, and some of the documentation
@@ -54,7 +54,7 @@ For a GeoCSV file describing a CTD experiment.
 __________________
 
 
-## "Rules," with the understanding the format is actively being developed
+## "Rules," with the understanding the format is actively being developed.
 
 * There are three types of lines in a GeoCSV file: comment, header, data.
 
