@@ -1,8 +1,11 @@
 # This is retained as first-gen MATLAB parser (only) for MERMAID GeoCSV files.
 
-## Much of the work has been superseded by https://github.com/Bathymetrix/mermaid-geocsv, and some of the
-documentation below (e.g., discussion of MethodIdentifiers, which were
-abandoned in late 2026, is stale).
+Much of the work has been superseded by
+https://github.com/Bathymetrix/mermaid-geocsv, and some of the documentation
+below (e.g., discussion of MethodIdentifiers, which were abandoned in late 2026,
+is stale).
+
+__________________
 
 GeoCSV as I have developed it has officially been voted on and approved by the
 FDSN as a new data format, and I have been submitting GeoCSV files for MERMAID
@@ -46,9 +49,10 @@ But there is no reason these could not be, e.g.:
 
 For a GeoCSV file describing a CTD experiment.
 
+__________________
 
-## "Rules," with the understanding the format is actively changing based on
-various groups' recommendations (as it moves from development to FDSN standardization).
+
+## "Rules," with the understanding the format is actively being developed
 
 * There are three types of lines in a GeoCSV file: comment, header, data.
 
