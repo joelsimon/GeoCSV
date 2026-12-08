@@ -32,9 +32,9 @@ function [G, C] = readGeoCSV(filename)
 %    title('dives'); xlabel('date'); ylabel('depth (m)')
 %    figure; scatter(longitude360(G.Longitude), G.Latitude)
 %
-% Author: Joel D. Simon
-% Contact: jdsimon@alumni.princeton.edu | joeldsimon@gmail.com
-% Last modified: 26-Sep-2024, 24.1.0.2568132 (R2024a) Update 1 on MACA64 (geo_mac)
+% Author: Joel D. Simon <jdsimon@bathymetrix.com>
+% Last modified: 08-Dec-2026, 9.13.0.2553342 (R2022b) Update 9 on MACI64 (geo_mac)
+% (in reality: Intel MATLAB in Rosetta 2 running on an Apple silicon Mac)
 % Last tested: GeoCSV v2.2.0-1, automaid v4.0.0-1
 
 % Future:
@@ -115,21 +115,21 @@ while true
             error('Did not find required "#delimiter: <char>" comment line')
 
         end
-        hdr = strsplit(hdr, C.delimiter);
+        hdr = strsplit(hdr, C.delimiter, 'CollapseDelimiters', false);
 
         % Field type, e.g., string or datetime (for computers)
         if ~isfield(C, 'field_type')
             error('Did not find required "#field_type: <char>" comment line')
 
         end
-        ftype = strsplit(C.field_type, C.delimiter);
+        ftype = strsplit(C.field_type, C.delimiter, 'CollapseDelimiters', false);
 
         % Field unit, e.g., iso8601 or degreees_north (for humans)
         if ~isfield(C, 'field_unit')
             error('Did not find required "#field_unit: <char>" comment line')
 
         end
-        funit = strsplit(C.field_unit, C.delimiter);
+        funit = strsplit(C.field_unit, C.delimiter, 'CollapseDelimiters', false);
 
         % Check metadata and data lines are self consistent.
         if length(hdr) ~= length(ftype) || length(ftype) ~= length(funit)
@@ -148,7 +148,7 @@ while true
     %% DATA lines are all uncommented lines after HEADER
     else
         % Split the data line along the delimiter.
-        data = strsplit(l, C.delimiter);
+        data = strsplit(l, C.delimiter, 'CollapseDelimiters', false);
         dline = dline + 1;
 
         % The number of data columns matches the header, which where used to
