@@ -1,3 +1,9 @@
+# This is retained as first-gen MATLAB parser (only) for MERMAID GeoCSV files.
+
+## Much of the work has been superseded by https://github.com/Bathymetrix/mermaid-geocsv, and some of the
+documentation below (e.g., discussion of MethodIdentifiers, which were
+abandoned in late 2026, is stale).
+
 GeoCSV as I have developed it has officially been voted on and approved by the
 FDSN as a new data format, and I have been submitting GeoCSV files for MERMAID
 floats to the EarthScope (IRIS) MDA for years
@@ -5,9 +11,7 @@ floats to the EarthScope (IRIS) MDA for years
 formatting restrictions etc.) are still being worked out, so what follows is not
 fully standardized as writing.
 
-%% ___________________________________________________________________________ %%
-
-A Primer on the GeoCSV Metadata Format
+## A Primer on the GeoCSV Metadata Format
 
 !!! These are Joel D. Simon's thoughts/opinions
 !!! These "rules" have not been voted on/adopted by the FDSN
@@ -16,8 +20,6 @@ A Primer on the GeoCSV Metadata Format
 Author: Joel D. Simon
 Contact: jdsimon@alumni.princeton.edu | joeldsimon@gmail.com
 Last modified: 15-Jun-2023
-
-%% ___________________________________________________________________________ %%
 
 GeoCSV is a simple text file format that describes the metadata required to
 process data from moving stations (MERMAID; see http://earthscopeoceans.org/).
@@ -44,10 +46,9 @@ But there is no reason these could not be, e.g.:
 
 For a GeoCSV file describing a CTD experiment.
 
-%% ___________________________________________________________________________ %%
 
-Rules, with the understanding the format is actively changing based on various
-groups' recommendations (as it moves from development to FDSN standardization).
+## "Rules," with the understanding the format is actively changing based on
+various groups' recommendations (as it moves from development to FDSN standardization).
 
 * There are three types of lines in a GeoCSV file: comment, header, data.
 
@@ -84,5 +85,3 @@ groups' recommendations (as it moves from development to FDSN standardization).
   readers (ones that do not require, e.g., number or header lines or delimiter
   character be specified) that concurrently self-document via unit type and
   format specification.
-
-* More to follow...
