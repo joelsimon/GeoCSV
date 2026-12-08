@@ -1,4 +1,6 @@
-# This is retained as first-gen MATLAB parser (only) for MERMAID GeoCSV files.
+# Are you perhaps looking for: [mermaid-geocsv](https://github.com/Bathymetrix/mermaid-geocsv)?
+
+## This is retained as first-gen MATLAB parser (only) for MERMAID GeoCSV files.
 
 Much of the work has been superseded by
 https://github.com/Bathymetrix/mermaid-geocsv, and some of the documentation
